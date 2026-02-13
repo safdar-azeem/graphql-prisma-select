@@ -1,6 +1,6 @@
 {
   "name": "graphql-prisma-select",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "Graphql plugin to ResolveInfo to Prisma Select object",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
