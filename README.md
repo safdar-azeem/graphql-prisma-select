@@ -19,6 +19,8 @@ npm install graphql-prisma-select
 yarn add graphql-prisma-select
 ```
 
+> Don't forget to follow me on [GitHub](https://github.com/safdar-azeem)!
+
 ## Usage
 
 ### Basic Usage with Prisma
@@ -29,25 +31,25 @@ In your resolver, pass the `info` object to `prismaSelect` and spread the result
 import { prismaSelect } from 'graphql-prisma-select'
 
 const resolvers = {
-	Query: {
-		users: async (parent, args, context, info) => {
-			const select = prismaSelect(info)
+  Query: {
+    users: async (parent, args, context, info) => {
+      const select = prismaSelect(info)
 
-			// Equivalent to: prisma.user.findMany({ select: { id: true, email: true, ... } })
-			return context.prisma.user.findMany({
-				...args, // pagination, filtering, etc.
-				select,
-			})
-		},
+      // Equivalent to: prisma.user.findMany({ select: { id: true, email: true, ... } })
+      return context.prisma.user.findMany({
+        ...args, // pagination, filtering, etc.
+        select,
+      })
+    },
 
-		user: async (parent, { id }, context, info) => {
-			const select = prismaSelect(info)
-			return context.prisma.user.findUnique({
-				where: { id },
-				select,
-			})
-		},
-	},
+    user: async (parent, { id }, context, info) => {
+      const select = prismaSelect(info)
+      return context.prisma.user.findUnique({
+        where: { id },
+        select,
+      })
+    },
+  },
 }
 ```
 
@@ -57,7 +59,7 @@ You can exclude specific fields from being selected in the database, for example
 
 ```typescript
 const select = prismaSelect(info, {
-	excludeFields: ['password', 'virtualField'],
+  excludeFields: ['password', 'virtualField'],
 })
 ```
 
