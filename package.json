@@ -1,6 +1,6 @@
 {
   "name": "graphql-prisma-select",
-  "version": "0.0.2",
+  "version": "0.0.1",
   "description": "Graphql plugin to ResolveInfo to Prisma Select object",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -9,7 +9,10 @@
   "scripts": {
     "build": "tsc",
     "test": "vitest",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "release:patch": "npm version patch && npm publish",
+    "release:minor": "npm version minor && npm publish",
+    "release:major": "npm version major && npm publish"
   },
   "keywords": [
     "graphql",
@@ -20,6 +23,9 @@
     "prisma-select",
     "prisma-plugin",
     "plugin"
+  ],
+  "files": [
+    "dist"
   ],
   "license": "MIT",
   "peerDependencies": {
