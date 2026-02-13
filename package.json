@@ -1,0 +1,43 @@
+{
+  "name": "graphql-prisma-select",
+  "version": "0.0.2",
+  "description": "Graphql plugin to ResolveInfo to Prisma Select object",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "author": "safdar-azeem",
+  "repository": "https://github.com/safdar-azeem/graphql-prisma-select",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "graphql",
+    "prisma",
+    "select",
+    "optimization",
+    "performance",
+    "prisma-select",
+    "prisma-plugin",
+    "plugin"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "graphql": "^16.0.0"
+  },
+  "devDependencies": {
+    "graphql": "^16.8.1",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.1",
+    "@types/node": "^20.11.5"
+  },
+  "prettier": {
+    "printWidth": 100,
+    "semi": false,
+    "singleQuote": true,
+    "trailingComma": "es5",
+    "tabWidth": 2,
+    "endOfLine": "auto",
+    "bracketSameLine": true
+  }
+}
